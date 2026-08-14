@@ -1,0 +1,37 @@
+# ============ 隐私 / 内部目录（严禁公开）============
+# WorkBuddy 内部目录，含个人记忆与绝对路径，禁止纳入任何公开仓库
+.workbuddy/
+
+# ============ Python ============
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ============ 依赖 / 构建产物 ============
+*.egg-info/
+build/
+dist/
+
+# ============ 临时与运行产物 ============
+# 安装依赖时产生的日志
+install_log.txt
+# 音视频 / 字幕等运行产出
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.flac
+*.m4a
+*.ogg
+*.srt
+*.vtt
+output/
+out/
+tmp/
+
+# 说明：技能自身的忽略规则见 skills/video-to-subtitle/.gitignore
+#       （已覆盖该子目录内的 .venv / __pycache__ / 转写产物等）

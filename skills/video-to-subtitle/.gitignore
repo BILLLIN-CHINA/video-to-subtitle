@@ -1,0 +1,31 @@
+# 隔离虚拟环境（由 install_deps.py 生成）
+.venv/
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 依赖/构建产物
+*.egg-info/
+build/
+dist/
+
+# 运行时产生的临时与输出文件（不纳入版本控制）
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.flac
+*.m4a
+*.ogg
+*.srt
+*.vtt
+*.txt
+*_transcript.*
+output/
+out/
+tmp/
